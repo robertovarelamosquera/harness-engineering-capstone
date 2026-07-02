@@ -1,0 +1,6 @@
+hot_state.json byte size:
+714 bytes
+
+warm tier total defects: 40 (seeded from fixtures/defects.json)
+shift run: --since 2026-04-25T00:00:00Z --shift C --recorded-response fixtures/recorded_responses/shift_C_2026-04-30.json
+new defects returned by SQL query: 3
